@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pen_button_lower">Bouton du bas (près de la pointe)</string>
+    <string name="pen_button_upper">Bouton du haut</string>
+    <string name="pen_action_none">Rien</string>
+    <string name="pen_action_eraser">Gomme (aller-retour)</string>
+    <string name="pen_action_last_tool">Revenir à l\'outil précédent</string>
+    <string name="pen_action_highlighter">Surligneur / stylo</string>
+    <string name="pen_action_lasso">Lasso (aller-retour)</string>
+    <string name="pen_action_shape">Formes (aller-retour)</string>
+    <string name="pen_action_next_color">Couleur suivante</string>
+    <string name="pen_action_floating_bar">Afficher ou masquer la barre flottante</string>
+    <string name="pen_action_read_only">Activer ou quitter la lecture seule</string>
+
+    <string name="float_setting">Barre d\'outils flottante</string>
+    <string name="float_move">Déplacer la barre d\'outils</string>
+    <string name="float_vertical">Mettre la barre à la verticale</string>
+    <string name="float_horizontal">Mettre la barre à l\'horizontale</string>
+    <string name="float_close">Fermer la barre flottante</string>
+
+    <string name="read_only">Lecture seule</string>
+    <string name="read_only_enter">Passer en lecture seule</string>
+    <string name="read_only_edit">Modifier</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="press_underline">Souligner</string>
+    <string name="press_mark_yellow">Surligner en jaune</string>
+    <string name="press_mark_green">Surligner en vert</string>
+    <string name="press_mark_pink">Surligner en rose</string>
+    <string name="press_mark_blue">Surligner en bleu</string>
+    <string name="press_paste_text">Coller le texte</string>
+    <string name="press_select">Sélectionner</string>
+    <string name="press_select_all">Tout sélectionner</string>
+    <string name="press_text">Texte</string>
+    <string name="press_photo">Photo</string>
+    <string name="press_write">Écrire</string>
+    <string name="display_two_pages">Deux pages côte à côte</string>
+    <string name="plot_names">Noms des axes</string>
+    <string name="line_dash_length">Longueur des traits</string>
+    <string name="line_dash_gap">Espacement</string>
+    <string name="line_dash_reset">Réglages d\'origine</string>
+</resources>

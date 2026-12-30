@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Titre d'une note rapide : %1$s = date et heure courtes -->
+    <string name="data_quick_note_title">Note rapide %1$s</string>
+</resources>

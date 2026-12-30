@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="view_pages">Gestionnaire de pages</string>
+    <string name="view_popup">Fenêtre flottante</string>
+    <string name="view_ui_mode">Réduire ou rétablir l\'affichage</string>
+    <string name="view_search">Rechercher dans la note</string>
+    <string name="view_display">Réglages d\'affichage</string>
+    <string name="view_side">Menu latéral</string>
+    <string name="view_write">Écrire</string>
+    <string name="view_notes_hidden">Annotations masquées</string>
+    <string name="view_notes_show">Afficher</string>
+</resources>

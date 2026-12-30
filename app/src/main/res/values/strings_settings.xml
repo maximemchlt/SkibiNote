@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_scale_label">Taille de l\'interface : %1$d %%</string>
+    <string name="ui_scale_help">Change les textes, les boutons et les cartes. La taille des pages et de votre écriture ne bouge pas.</string>
+    <string name="ui_size_compact">Compacte</string>
+    <string name="ui_size_normal">Normale</string>
+    <string name="ui_size_large">Grande</string>
+    <string name="ui_size_xlarge">Très grande</string>
+    <string name="help_title">Astuces</string>
+    <string name="help_favorite">Touchez l\'étoile d\'un carnet pour le mettre dans les favoris.</string>
+    <string name="help_sort">Le tri range les carnets par date de modification ou par titre.</string>
+    <string name="help_folder">Un dossier peut contenir des carnets et d\'autres dossiers.</string>
+    <string name="help_drag">Gardez le doigt sur un carnet, puis glissez-le sur un dossier pour le ranger.</string>
+    <string name="help_select">La coche en haut à droite permet de choisir plusieurs carnets, pour les déplacer ou les supprimer ensemble.</string>
+    <string name="help_trash">Un carnet supprimé va dans la corbeille. Il y reste jusqu\'à ce que vous le restauriez ou que vous la vidiez.</string>
+    <string name="help_backup">La corbeille n\'est pas comprise dans les sauvegardes. Celles-ci se trouvent dans Fichiers.</string>
+    <string name="help_search">La recherche lit aussi le texte des pages, les PDF et votre écriture.</string>
+    <string name="help_size">Réglages : la taille de l\'interface agrandit les textes et les boutons, sans toucher aux pages.</string>
+    <string name="setting_accent">Couleur</string>
+    <string name="accent_green">Vert</string>
+    <string name="accent_violet">Mauve électrique</string>
+    <string name="accent_custom">Ma couleur</string>
+    <string name="accent_help">L\'icône de l\'application change aussi, une fois que vous l\'avez quittée (pour « Ma couleur », la plus proche du vert ou du mauve).</string>
+</resources>

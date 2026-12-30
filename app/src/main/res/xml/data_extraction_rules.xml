@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- La clé d'API ne quitte jamais l'appareil : ni sauvegarde dans le nuage, ni transfert. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="ai.xml" />
+        <exclude domain="sharedpref" path="drive.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="ai.xml" />
+        <exclude domain="sharedpref" path="drive.xml" />
+    </device-transfer>
+</data-extraction-rules>

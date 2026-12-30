@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plot_action">Tracer une fonction</string>
+    <string name="plot_title">Fonctions sur le repère</string>
+    <string name="plot_preview">Aperçu du graphique</string>
+    <string name="plot_function">Fonction %1$d, y =</string>
+    <string name="plot_color">Couleur de la fonction %1$d</string>
+    <string name="plot_remove_function">Supprimer la fonction %1$d</string>
+    <string name="plot_add">Ajouter une fonction</string>
+    <string name="plot_x_min">x de</string>
+    <string name="plot_x_max">x à</string>
+    <string name="plot_y_min">y de</string>
+    <string name="plot_y_max">y à</string>
+    <string name="plot_bad_bounds">Bornes invalides : deux nombres par axe, le premier plus petit que le second.</string>
+    <string name="plot_fit_y">Ajuster y</string>
+    <string name="plot_grid">Grille</string>
+    <string name="plot_remove_all">Retirer les courbes</string>
+    <string name="plot_draw">Tracer</string>
+</resources>

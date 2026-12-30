@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customize_title">Personnaliser</string>
+    <string name="customize_open">Personnaliser…</string>
+    <string name="customize_bars">Barre d\'outils</string>
+    <string name="customize_position">Position</string>
+    <string name="customize_top">En haut</string>
+    <string name="customize_bottom">En bas</string>
+    <string name="customize_color">Couleur de la barre simple</string>
+    <string name="customize_black">Noire</string>
+    <string name="customize_themed">Couleur du thème</string>
+    <string name="customize_buttons">Boutons</string>
+    <string name="customize_up">Monter : %1$s</string>
+    <string name="customize_down">Descendre : %1$s</string>
+    <string name="customize_hidden_help">Un bouton retiré reste dans le menu ⋯.</string>
+    <string name="customize_scroll">Défilement et zoom</string>
+    <string name="customize_handle">Poignée de défilement</string>
+    <string name="customize_right">Droite</string>
+    <string name="customize_left">Gauche</string>
+    <string name="customize_none">Aucune</string>
+    <string name="customize_page_pill">Pastille de page</string>
+    <string name="customize_zoom_lock">Bloquer le zoom à deux doigts</string>
+    <string name="customize_look">Apparence</string>
+</resources>

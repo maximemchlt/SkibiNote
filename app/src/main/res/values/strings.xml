@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkibiNote</string>
+    <string name="undo_toast">Annulé</string>
+    <string name="tool_pen">Stylo</string>
+    <string name="tool_highlighter">Surligneur</string>
+    <string name="tool_shape">Formes</string>
+    <string name="shape_line">Ligne</string>
+    <string name="shape_arrow">Flèche</string>
+    <string name="shape_rect">Rectangle</string>
+    <string name="shape_ellipse">Ellipse</string>
+    <string name="shape_triangle">Triangle</string>
+    <string name="shape_diamond">Losange</string>
+    <string name="shape_axes_xy">Axes x, y</string>
+    <string name="shape_axes_xyz">Axes x, y, z</string>
+    <string name="tool_eraser">Gomme</string>
+    <string name="tool_lasso">Sélection</string>
+    <string name="tool_text">Texte</string>
+    <string name="undo">Annuler</string>
+    <string name="redo">Rétablir</string>
+    <string name="settings">Réglages</string>
+    <string name="close">Fermer</string>
+    <string name="setting_finger">Dessiner au doigt</string>
+    <string name="setting_two_finger_undo">Annuler par double tap à deux doigts</string>
+    <string name="setting_shapes">Reconnaissance des formes (maintenir le stylet en fin de trait)</string>
+    <string name="setting_theme">Thème</string>
+    <string name="theme_system">Système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+</resources>

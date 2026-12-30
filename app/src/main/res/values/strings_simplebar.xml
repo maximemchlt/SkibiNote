@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="simplebar_setting">Barre d\'outils simple (une seule ligne)</string>
+    <string name="simplebar_add_pen">Ajouter un stylo</string>
+    <string name="simplebar_pen">Stylo %1$d, %2$s, épaisseur %3$s</string>
+    <string name="simplebar_pen_options">Options du stylo</string>
+    <string name="simplebar_open_notes">Carnets ouverts</string>
+    <string name="simplebar_active_note">Carnet affiché</string>
+</resources>

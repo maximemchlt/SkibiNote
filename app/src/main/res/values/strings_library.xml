@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_search_hint">Rechercher dans vos carnets</string>
+    <string name="library_drag">Glisser vers un dossier</string>
+    <string name="library_clear">Effacer la recherche</string>
+    <string name="library_sort">Trier</string>
+    <string name="library_sort_recent">Plus récents</string>
+    <string name="library_sort_title">Titre (A à Z)</string>
+    <string name="library_new_note">Nouveau carnet</string>
+    <string name="library_create">Créer</string>
+    <string name="library_save">Enregistrer</string>
+    <string name="library_cancel">Annuler</string>
+    <string name="library_delete">Supprimer</string>
+    <string name="library_more">Options du carnet</string>
+    <string name="library_rename">Renommer</string>
+    <string name="library_rename_title">Renommer le carnet</string>
+    <string name="library_move">Déplacer vers un dossier</string>
+    <string name="library_move_title">Déplacer le carnet</string>
+    <string name="library_move_confirm">Déplacer</string>
+    <string name="library_change_cover">Changer la couverture</string>
+    <string name="library_cover_title">Couverture</string>
+    <string name="library_cover_label">Couleur de couverture</string>
+    <string name="library_paper_label">Papier</string>
+    <string name="library_paper_blank">Blanc</string>
+    <string name="library_paper_lined">Ligné</string>
+    <string name="library_paper_grid">Quadrillé</string>
+    <string name="library_paper_dots">Pointillé</string>
+    <string name="library_paper_cornell">Cornell</string>
+    <string name="library_paper_music">Musique</string>
+    <string name="library_paper_planner">Planning</string>
+    <string name="library_note_title">Titre</string>
+    <string name="library_untitled">Sans titre</string>
+    <string name="library_folder">Dossier</string>
+    <string name="library_folder_hint">Sans dossier</string>
+    <string name="library_delete_title">Supprimer « %1$s » ?</string>
+    <string name="library_delete_message">Ce carnet et toutes ses pages seront supprimées définitivement. Cette action est irréversible.</string>
+    <string name="library_empty_title">Aucun carnet pour l\'instant</string>
+    <string name="library_empty_message">Créez votre premier carnet pour commencer à écrire.</string>
+    <string name="library_no_result">Aucun résultat pour cette recherche</string>
+    <string name="library_empty_place">Aucun carnet ici pour l\'instant</string>
+
+    <string name="library_documents">Documents</string>
+    <string name="library_favorites">Favoris</string>
+    <string name="library_favorite">Ajouter aux favoris</string>
+    <string name="library_unfavorite">Retirer des favoris</string>
+    <string name="library_root">Bibliothèque</string>
+    <string name="library_parent_folder">Dossier parent</string>
+    <string name="library_new_folder">Nouveau dossier</string>
+    <string name="library_folder_name">Nom du dossier</string>
+    <string name="library_folder_options">Options du dossier</string>
+    <string name="library_rename_folder">Renommer le dossier</string>
+    <string name="library_move_folder_title">Déplacer le dossier</string>
+    <string name="library_delete_folder_title">Supprimer le dossier « %1$s » ?</string>
+    <string name="library_delete_folder_message">Les carnets et les sous-dossiers qu\'il contient remontent dans le dossier parent. Aucun carnet n\'est effacé.</string>
+    <string name="library_subject">Matière</string>
+    <string name="library_subject_hint">Aucune matière</string>
+    <string name="library_subject_menu">Matière</string>
+    <string name="library_subject_title">Matière du carnet</string>
+    <string name="library_duplicate">Dupliquer</string>
+
+    <string name="library_section_notes">Carnets</string>
+    <string name="library_section_pages">Pages</string>
+    <string name="library_hit_meta">Page %1$d · %2$s</string>
+    <string name="library_source_typed">texte tapé</string>
+    <string name="library_source_ink">écriture</string>
+    <string name="library_source_doc">document</string>
+    <string name="library_ink_title">Chercher aussi dans votre écriture</string>
+    <string name="library_ink_message">Pour lire votre écriture, SkibiNote télécharge une seule fois un modèle d\'environ 20 Mo. Ensuite, tout se fait sur la tablette : vos carnets ne sont pas envoyés.</string>
+    <string name="library_ink_enable">Activer</string>
+    <string name="library_ink_downloading">Téléchargement du modèle…</string>
+
+    <string name="library_import_pdf">Importer un PDF</string>
+    <string name="library_export">Exporter et partager</string>
+    <string name="library_backup_note">Sauvegarder dans un fichier</string>
+    <string name="library_restore">Restaurer une sauvegarde</string>
+    <string name="library_restore_message">Les carnets de la sauvegarde seront AJOUTÉS à vos carnets. Rien n\'est remplacé ni supprimé.</string>
+    <string name="library_restore_choose">Choisir le fichier</string>
+    <string name="library_busy_import">Import du PDF %1$d sur %2$d…</string>
+    <string name="library_busy_backup">Sauvegarde en cours…</string>
+    <string name="library_busy_restore">Restauration en cours…</string>
+    <string name="library_err_protected">« %1$s » est protégé par un mot de passe : import impossible.</string>
+    <string name="library_err_unreadable">« %1$s » est illisible ou n\'est pas un PDF valide.</string>
+    <string name="library_err_space">Plus assez de place sur la tablette pour « %1$s ».</string>
+    <string name="library_err_image">Cette image n\'a pas pu être importée.</string>
+    <string name="library_backup_failed">Échec de la sauvegarde : le fichier n\'a pas pu être écrit. Aucune sauvegarde n\'a été créée.</string>
+    <string name="library_backup_failed_space">Échec de la sauvegarde : plus assez de place à l\'emplacement choisi. Aucune sauvegarde n\'a été créée.</string>
+    <string name="library_restore_failed">Restauration impossible : le fichier est illisible ou n\'est pas une sauvegarde SkibiNote.</string>
+    <string name="library_restore_failed_space">Restauration interrompue : plus assez de place sur la tablette.</string>
+    <string name="library_style_summary">Style de la page : %1$s, %2$s</string>
+
+    <plurals name="library_imported">
+        <item quantity="one">%d PDF importé.</item>
+        <item quantity="other">%d PDF importés.</item>
+    </plurals>
+    <plurals name="library_backup_done">
+        <item quantity="one">Sauvegarde terminée : %d carnet.</item>
+        <item quantity="other">Sauvegarde terminée : %d carnets.</item>
+    </plurals>
+    <plurals name="library_restore_done">
+        <item quantity="one">%d carnet ajouté. Vos carnets existants n\'ont pas été modifiés.</item>
+        <item quantity="other">%d carnets ajoutés. Vos carnets existants n\'ont pas été modifiés.</item>
+    </plurals>
+
+    <plurals name="library_indexing">
+        <item quantity="one">Lecture des pages : encore %d page</item>
+        <item quantity="other">Lecture des pages : encore %d pages</item>
+    </plurals>
+
+    <plurals name="library_pages">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+
+    <!-- Dans le même ordre que coverColors (LibraryScreen.kt) -->
+    <string-array name="library_cover_names">
+        <item>Bleu</item>
+        <item>Vert</item>
+        <item>Rouge</item>
+        <item>Orange</item>
+        <item>Violet</item>
+        <item>Jaune</item>
+        <item>Turquoise</item>
+        <item>Ardoise</item>
+    </string-array>
+</resources>

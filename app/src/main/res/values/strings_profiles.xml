@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profiles_title">Mes configurations</string>
+    <string name="profiles_help">Enregistrez vos réglages, stylos et couleurs sous un nom, puis touchez ce nom pour les retrouver.</string>
+    <string name="profiles_save">Enregistrer la configuration actuelle</string>
+    <string name="profiles_name">Nom (40 caractères au plus)</string>
+    <string name="profiles_exists">Ce nom existe déjà. Remplacer cette configuration ?</string>
+    <string name="profiles_taken">Ce nom est déjà pris.</string>
+    <string name="profiles_ok">Enregistrer</string>
+    <string name="profiles_replace">Remplacer</string>
+    <string name="profiles_cancel">Annuler</string>
+    <string name="profiles_apply">Appliquer</string>
+    <string name="profiles_active">Configuration active</string>
+    <string name="profiles_more">Options de « %1$s »</string>
+    <string name="profiles_update">Mettre à jour avec les réglages actuels</string>
+    <string name="profiles_rename">Renommer</string>
+    <string name="profiles_delete">Supprimer</string>
+    <string name="profiles_delete_confirm">Supprimer la configuration « %1$s » ?</string>
+    <string name="profiles_reset">Revenir aux réglages d\'origine</string>
+    <string name="profiles_reset_confirm">Revenir aux réglages d\'origine ? Les réglages, stylos et couleurs non enregistrés dans une configuration seront perdus.</string>
+    <string name="profiles_reset_ok">Réinitialiser</string>
+    <string name="profiles_undo">Reprendre mes réglages d\'avant</string>
+</resources>

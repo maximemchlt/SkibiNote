@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eraser_kind">Type de gomme</string>
+    <string name="eraser_standard_short">Standard</string>
+    <string name="eraser_stroke_short">Trait</string>
+    <string name="eraser_standard">Gomme standard</string>
+    <string name="eraser_stroke">Gomme de trait</string>
+    <string name="eraser_standard_help">Efface seulement ce que la gomme touche.</string>
+    <string name="eraser_stroke_help">Efface d\'un coup chaque trait touché.</string>
+    <string name="eraser_options">Options de la gomme</string>
+    <string name="eraser_auto_return">Reprendre l\'outil précédent après avoir gommé</string>
+    <string name="eraser_clear_page">Effacer toute la page</string>
+    <string name="eraser_px">%1$d px</string>
+</resources>

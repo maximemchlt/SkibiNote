@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Même valeur que PlumierDarkColors.background (Theme.kt) : pas d'éclair blanc avant la première image -->
+    <color name="plumier_background">#FF1B1D1C</color>
+</resources>

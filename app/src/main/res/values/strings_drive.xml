@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_title">Google Drive</string>
+    <string name="drive_intro">SkibiNote range un fichier « SkibiNote.zip » dans votre Drive et n\'a accès qu\'à ce fichier. L\'appli Google Drive doit être installée et connectée à votre compte.</string>
+    <string name="drive_not_sync">C\'est une sauvegarde, pas une synchronisation en direct entre deux appareils : chaque envoi remplace tout le fichier par les carnets de cette tablette. La date indique la remise du fichier à l\'application Drive, qui le met en ligne ensuite.</string>
+    <string name="drive_choose">Choisir l\'emplacement</string>
+    <string name="drive_have_file">J\'ai déjà un fichier de sauvegarde</string>
+    <string name="drive_existing">Ce fichier contient peut-être déjà vos carnets. Rien ne sera envoyé tant que vous n\'aurez pas choisi. Sur un nouvel appareil, restaurez d\'abord.</string>
+    <string name="drive_place">Emplacement : %1$s</string>
+    <string name="drive_never">Aucune sauvegarde envoyée pour l\'instant.</string>
+    <string name="drive_last">Dernière sauvegarde : %1$s</string>
+    <string name="drive_now">Sauvegarder maintenant</string>
+    <string name="drive_restore">Restaurer depuis le Drive</string>
+    <string name="drive_replace">Remplacer par les carnets de cette tablette</string>
+    <string name="drive_replace_message">Le contenu actuel du fichier sera perdu : il ne contiendra plus que les carnets de cette tablette.</string>
+    <string name="drive_disconnect">Déconnecter</string>
+    <string name="drive_confirm">Continuer</string>
+    <string name="drive_close">Fermer</string>
+    <string name="drive_busy_connect">Connexion au fichier…</string>
+    <string name="drive_refused">Cet emplacement ne permet pas de garder l\'accès au fichier. Choisissez-en un autre, par exemple Google Drive.</string>
+    <string name="drive_sent">Sauvegarde envoyée.</string>
+    <string name="drive_empty">Aucun carnet : le fichier n\'a pas été remplacé.</string>
+    <string name="drive_err_reconnect">Accès au fichier perdu (supprimé, déplacé ou autorisation retirée). Choisissez-le à nouveau.</string>
+    <string name="drive_err_space">La dernière sauvegarde a échoué : plus assez de place.</string>
+    <string name="drive_err_failed">La dernière sauvegarde a échoué. Vérifiez la connexion, puis réessayez.</string>
+    <string name="drive_restore_failed">Restauration impossible : le fichier du Drive n\'a pas pu être lu ou n\'est pas une sauvegarde SkibiNote.</string>
+</resources>

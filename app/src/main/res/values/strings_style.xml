@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="style_paper">Papier</string>
+    <string name="style_color">Couleur du papier</string>
+    <string name="style_format">Format</string>
+    <string name="style_format_a4">A4</string>
+    <string name="style_format_a5">A5</string>
+    <string name="style_format_letter">Lettre</string>
+    <string name="style_format_square">Carré</string>
+    <string name="style_format_screen">Écran 16:9</string>
+    <string name="style_format_custom">Personnalisé</string>
+    <string name="style_portrait">Portrait</string>
+    <string name="style_landscape">Paysage</string>
+    <string name="style_spacing">Espacement : %1$d</string>
+    <string name="style_margin_switch">Marge</string>
+    <string name="style_margin">Position de la marge : %1$d</string>
+    <string name="style_background">Image de fond</string>
+    <string name="style_pick_image">Choisir une image</string>
+    <string name="style_remove_image">Retirer</string>
+    <string name="style_templates">Mes modèles</string>
+    <string name="style_save_template">Enregistrer comme modèle</string>
+    <string name="style_template_name">Nom du modèle</string>
+    <string name="style_delete_template">Supprimer le modèle %1$s</string>
+    <string name="style_delete_title">Supprimer le modèle « %1$s » ?</string>
+    <string name="style_replace_title">Un modèle « %1$s » existe déjà. Le remplacer ?</string>
+    <string name="style_replace">Remplacer</string>
+    <string name="style_page_style">Style de la page</string>
+
+    <!-- Dans le même ordre que paperColors (PageStylePicker.kt) -->
+    <string-array name="style_color_names">
+        <item>Ivoire</item>
+        <item>Blanc</item>
+        <item>Gris clair</item>
+        <item>Jaune clair</item>
+        <item>Vert clair</item>
+        <item>Bleu clair</item>
+        <item>Rose</item>
+        <item>Sombre</item>
+    </string-array>
+</resources>

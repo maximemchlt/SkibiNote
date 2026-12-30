@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="latex_equation">Équation LaTeX</string>
+    <string name="latex_hint">Code LaTeX, par exemple \\frac{a}{b}</string>
+    <string name="latex_preview">Aperçu de la formule</string>
+    <string name="latex_invalid">Code LaTeX non valide</string>
+    <string name="latex_size">Taille : %1$d</string>
+    <string name="latex_copy">Copier le code</string>
+    <string name="latex_insert">Insérer</string>
+    <string name="latex_save">Enregistrer</string>
+    <string name="latex_delete">Supprimer</string>
+    <string name="latex_cancel">Annuler</string>
+    <string name="latex_replace">Remplacer l\'écriture</string>
+    <string name="latex_convert">Convertir en LaTeX</string>
+    <string name="latex_converting">Lecture de l\'équation…</string>
+    <string name="latex_no_key">Pour convertir l\'écriture, ajoutez d\'abord votre clé d\'API Gemini dans l\'assistant. Rien n\'a été envoyé.</string>
+    <string name="latex_close">Fermer</string>
+    <string name="latex_key_fraction">Fraction</string>
+    <string name="latex_key_power">Puissance</string>
+    <string name="latex_key_index">Indice</string>
+    <string name="latex_key_root">Racine</string>
+    <string name="latex_key_integral">Intégrale</string>
+    <string name="latex_key_sum">Somme</string>
+    <string name="latex_key_limit">Limite</string>
+    <string name="latex_key_vector">Vecteur</string>
+    <string name="latex_key_matrix">Matrice 2×2</string>
+    <string name="latex_key_system">Système</string>
+    <string name="latex_key_le">Inférieur ou égal</string>
+    <string name="latex_key_ge">Supérieur ou égal</string>
+    <string name="latex_key_ne">Différent</string>
+    <string name="latex_key_times">Multiplier</string>
+    <string name="latex_key_pi">Pi</string>
+    <string name="latex_key_alpha">Alpha</string>
+    <string name="latex_key_beta">Bêta</string>
+    <string name="latex_key_theta">Thêta</string>
+    <string name="latex_key_infinity">Infini</string>
+    <string name="latex_key_arrow">Flèche</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="editor_line_dotted">Pointillé</string>
+    <string name="panel_width">Épaisseur</string>
+    <string name="panel_px">%1$d px</string>
+    <string name="panel_width_less">Diminuer l\'épaisseur</string>
+    <string name="panel_width_more">Augmenter l\'épaisseur</string>
+    <string name="panel_opacity">Opacité</string>
+    <string name="panel_percent">%1$d %%</string>
+    <string name="panel_erase_stroke">Gomme de trait</string>
+    <string name="panel_erase_partial">Gomme partielle</string>
+    <string name="panel_clear_page">Effacer la page</string>
+    <string name="panel_auto_return">Reprendre l\'outil précédent</string>
+    <string name="panel_kind_ink">Stylo</string>
+    <string name="panel_kind_highlighter">Surligneur</string>
+    <string name="panel_kind_shape">Formes</string>
+    <string name="panel_kind_image">Images</string>
+    <string name="panel_kind_text">Textes</string>
+    <string name="panel_kind_comment">Commentaires</string>
+    <string name="panel_straight">Ligne droite</string>
+    <string name="panel_line">Type de ligne</string>
+    <string name="panel_colors">Couleurs</string>
+    <string name="panel_recent">Couleurs récentes</string>
+    <string name="panel_delete">Supprimer</string>
+    <string name="panel_stroke_color">Couleur du trait</string>
+    <string name="panel_fill_color">Couleur de fond</string>
+    <string name="panel_fill_none">Aucun fond</string>
+    <string name="panel_fill_n">Fond %1$d</string>
+    <string name="panel_fill_custom">Autre couleur de fond</string>
+    <string name="panel_presets">Préréglages</string>
+    <string name="panel_preset_n">Préréglage de couleurs %1$d</string>
+    <string name="panel_shape_free">Forme libre</string>
+    <string name="panel_shape_arc">Arc</string>
+    <string name="panel_shape_pentagon">Pentagone</string>
+    <string name="panel_cut">Couper</string>
+    <string name="panel_move">Déplacer la sélection en tirant</string>
+    <string name="panel_recent_n">Couleur récente %1$d</string>
+    <string name="panel_my_pens">Mes stylos</string>
+    <string name="panel_add_current">Ajouter le stylo actuel</string>
+    <string name="panel_delete_pen">Supprimer le stylo choisi</string>
+    <string name="panel_shape_settings">Réglages des formes</string>
+</resources>

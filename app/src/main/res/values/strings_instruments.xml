@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="instrument_button">Instruments de géométrie</string>
+    <string name="instrument_ruler">Latte</string>
+    <string name="instrument_square">Équerre</string>
+    <string name="instrument_protractor">Rapporteur</string>
+    <string name="instrument_remove">Ranger l\'instrument</string>
+    <string name="instrument_active">Posé sur la page</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Gestionnaire de pages et volet -->
+    <string name="nav_pages_title">Pages</string>
+    <string name="nav_filter_all">Toutes</string>
+    <string name="nav_filter_annotated">Annotées</string>
+    <string name="nav_no_annotated">Aucune page annotée.</string>
+    <string name="nav_tab_annotations">Annotations</string>
+    <string name="nav_no_annotations">Aucune annotation. Les textes, commentaires, surlignages et traits apparaîtront ici.</string>
+    <plurals name="nav_texts">
+        <item quantity="one">%1$d texte</item>
+        <item quantity="other">%1$d textes</item>
+    </plurals>
+    <plurals name="nav_comments">
+        <item quantity="one">%1$d commentaire</item>
+        <item quantity="other">%1$d commentaires</item>
+    </plurals>
+    <plurals name="nav_highlights">
+        <item quantity="one">%1$d surlignage</item>
+        <item quantity="other">%1$d surlignages</item>
+    </plurals>
+    <plurals name="nav_strokes">
+        <item quantity="one">%1$d trait</item>
+        <item quantity="other">%1$d traits</item>
+    </plurals>
+    <!-- Curseur de page -->
+    <string name="nav_slider">Curseur de page</string>
+</resources>

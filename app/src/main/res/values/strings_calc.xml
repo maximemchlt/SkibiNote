@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calc_setting">Proposer le résultat des calculs</string>
+    <string name="calc_add">Ajouter %1$s à la page</string>
+    <string name="calc_dismiss">Fermer la suggestion</string>
+    <string name="calc_download">Télécharger la lecture de l\'écriture (20 Mo)</string>
+    <string name="calc_download_failed">Le téléchargement a échoué. Vérifiez la connexion, puis réessayez depuis la bibliothèque.</string>
+</resources>

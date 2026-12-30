@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_title">Assistant</string>
+    <string name="ai_close">Fermer l\'assistant</string>
+    <string name="ai_menu">Options de l\'assistant</string>
+    <string name="ai_new_chat">Nouvelle conversation</string>
+    <string name="ai_revoke">Retirer mon accord</string>
+    <string name="ai_delete_key">Supprimer la clé</string>
+    <string name="ai_delete_key_title">Supprimer la clé ?</string>
+    <string name="ai_delete_key_message">La clé sera effacée de cet appareil. Les carnets ne sont pas touchés.</string>
+    <string name="ai_delete">Supprimer</string>
+    <string name="ai_cancel">Annuler</string>
+
+    <string name="ai_gate_title">Avant d\'utiliser l\'assistant</string>
+    <string name="ai_gate_send">Chaque demande envoie à Google (service Gemini) les pages choisies, texte et images, ainsi que la question. Rien ne part sans un appui sur un bouton, et le nombre de pages envoyées est affiché avant chaque envoi.</string>
+    <string name="ai_gate_free">Avec une clé en accès gratuit, Google peut utiliser ces contenus pour améliorer ses produits, et des personnes peuvent les lire. Il ne faut donc y envoyer aucune information personnelle ou confidentielle.</string>
+    <string name="ai_gate_paid">Avec un compte où la facturation est active, Google dit ne pas s\'en servir pour améliorer ses produits.</string>
+    <string name="ai_gate_terms">Les conditions de Google réservent l\'API aux personnes de 18 ans et plus, et demandent l\'accès payant pour une appli proposée à des utilisateurs en Europe.</string>
+    <string name="ai_gate_key">Il faut une clé d\'API Gemini personnelle. Elle est chiffrée sur cet appareil, exclue des sauvegardes et jamais réaffichée.</string>
+    <string name="ai_agree">J\'ai compris et j\'accepte que les pages choisies et ma question soient envoyées à Google. Je peux retirer cet accord à tout moment.</string>
+    <string name="ai_get_key">Obtenir une clé (aistudio.google.com/apikey)</string>
+    <string name="ai_no_browser">Aucun navigateur n\'est installé. Ouvrir https://aistudio.google.com/apikey depuis un autre appareil.</string>
+    <string name="ai_key_label">Clé d\'API Gemini</string>
+    <string name="ai_check_save">Vérifier et enregistrer</string>
+    <string name="ai_checking">Vérification…</string>
+    <string name="ai_accept">Accepter et continuer</string>
+
+    <string name="ai_tab_chat">Discuter</string>
+    <string name="ai_tab_study">Étudier</string>
+    <string name="ai_tab_write">Écrire</string>
+    <string name="ai_tab_maths">Maths</string>
+    <string name="ai_tab_diagram">Schéma</string>
+
+    <string name="ai_scope_page">Cette page</string>
+    <string name="ai_scope_note">Ce carnet</string>
+    <string name="ai_scope_all">Tous les carnets</string>
+    <plurals name="ai_pages">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+    <plurals name="ai_images">
+        <item quantity="one">%d image</item>
+        <item quantity="other">%d images</item>
+    </plurals>
+    <string name="ai_will_send">Envoi à Google : %1$s, dont %2$s</string>
+    <string name="ai_will_send_text">Envoi à Google : le texte sélectionné (%1$d caractères), sans les pages</string>
+    <string name="ai_computing">Choix des pages…</string>
+    <string name="ai_need_topic">Écrire un sujet ou une question pour choisir les pages parmi tous les carnets.</string>
+    <string name="ai_no_pages">Aucune page à envoyer.</string>
+
+    <string name="ai_ask_hint">Poser une question</string>
+    <string name="ai_focus_hint">Précisions (facultatif)</string>
+    <string name="ai_send">Envoyer</string>
+    <string name="ai_stop">Arrêter</string>
+    <string name="ai_working">Réponse en cours…</string>
+    <string name="ai_chat_empty">Poser une question sur les pages choisies. La conversation est gardée tant que l\'appli reste ouverte, ou jusqu\'à « Nouvelle conversation ».</string>
+    <string name="ai_actions_hint">Choisir une action : elle s\'applique aux pages choisies ci-dessus.</string>
+    <string name="ai_write_on_selection">Les actions s\'appliquent au bloc de texte sélectionné.</string>
+    <string name="ai_write_on_page">Les actions s\'appliquent au texte de la page. Pour un seul bloc de texte tapé, le sélectionner dans l\'éditeur.</string>
+    <string name="ai_language">Langue : %1$s</string>
+    <string-array name="ai_languages">
+        <item>Anglais</item>
+        <item>Français</item>
+        <item>Espagnol</item>
+        <item>Allemand</item>
+        <item>Italien</item>
+        <item>Portugais</item>
+        <item>Néerlandais</item>
+        <item>Arabe</item>
+        <item>Chinois</item>
+        <item>Japonais</item>
+        <item>Latin</item>
+    </string-array>
+
+    <string name="ai_act_summary">Résumé</string>
+    <string name="ai_act_notions">Notions clés</string>
+    <string name="ai_act_exercises">Exercices</string>
+    <string name="ai_act_cards">Fiches</string>
+    <string name="ai_act_quiz">QCM</string>
+    <string name="ai_act_tf">Vrai ou faux</string>
+    <string name="ai_act_open">Questions ouvertes</string>
+    <string name="ai_act_fix">Corriger</string>
+    <string name="ai_act_rewrite">Réécrire</string>
+    <string name="ai_act_simplify">Simplifier</string>
+    <string name="ai_act_translate">Traduire</string>
+    <string name="ai_act_expand">Développer</string>
+    <string name="ai_act_structure">Structurer</string>
+    <string name="ai_act_recognize">Reconnaître</string>
+    <string name="ai_act_solve">Résoudre</string>
+    <string name="ai_act_explain">Expliquer</string>
+    <string name="ai_act_errors">Trouver les erreurs</string>
+    <string name="ai_act_plot">Tracer</string>
+    <string name="ai_act_diagram">Faire un schéma</string>
+
+    <string name="ai_before">Avant</string>
+    <string name="ai_after">Après</string>
+    <string name="ai_replace">Remplacer</string>
+    <string name="ai_insert_below">Insérer en dessous</string>
+    <string name="ai_applied">Fait. Le bouton Annuler de l\'éditeur rétablit l\'état précédent.</string>
+
+    <string name="ai_insert">Insérer dans le carnet</string>
+    <string name="ai_insert_new">Créer un nouveau carnet</string>
+    <string name="ai_insert_title">Insérer dans le carnet ?</string>
+    <string name="ai_insert_message">%1$s à ajouter après la page courante.</string>
+    <string name="ai_new_note_title">Créer un carnet ?</string>
+    <string name="ai_new_note_message">%1$s dans le nouveau carnet.</string>
+    <string name="ai_new_note_name">Titre du carnet</string>
+    <string name="ai_insert_confirm">Insérer</string>
+    <string name="ai_create">Créer</string>
+    <string name="ai_preview_page">Aperçu de la page %1$d</string>
+
+    <string name="ai_card_front">Question</string>
+    <string name="ai_card_back">Réponse</string>
+    <string name="ai_flip">Toucher pour retourner la fiche</string>
+    <string name="ai_quiz_progress">Réponses données : %1$d sur %2$d</string>
+    <string name="ai_quiz_score">Score : %1$d / %2$d</string>
+    <string name="ai_quiz_reset">Recommencer</string>
+    <string name="ai_correct">Bonne réponse</string>
+    <string name="ai_wrong">Mauvaise réponse</string>
+    <string name="ai_show_answer">Voir la réponse</string>
+    <string name="ai_hide_answer">Masquer la réponse</string>
+    <string name="ai_ref_unknown">p. ?</string>
+    <string name="ai_page_label">p. %1$d</string>
+    <string name="ai_page_in">%2$s, p. %1$d</string>
+
+    <string name="ai_err_no_key">Aucune clé n\'est enregistrée. Saisir une clé pour continuer.</string>
+    <string name="ai_err_bad_key">Google refuse la clé. Vérifier qu\'elle est copiée en entier, ou en créer une nouvelle sur aistudio.google.com/apikey (menu, puis « Supprimer la clé »).</string>
+    <string name="ai_err_no_credit">Le crédit ou la facturation du compte Google ne permet pas cette demande. Vérifier la facturation sur aistudio.google.com, ou réessayer plus tard.</string>
+    <string name="ai_err_rate">Trop de demandes en peu de temps. Attendre une minute, puis réessayer.</string>
+    <string name="ai_err_quota">Le quota du jour de la clé est atteint. Réessayer demain, ou vérifier les limites sur aistudio.google.com.</string>
+    <string name="ai_err_overloaded">Les serveurs de Google sont surchargés. Réessayer dans quelques minutes.</string>
+    <string name="ai_err_timeout">Google a mis trop de temps à répondre. Demander moins de choses à la fois, ou réessayer.</string>
+    <string name="ai_err_model">Le modèle d\'IA demandé est introuvable chez Google. Vérifier qu\'une mise à jour de l\'appli est disponible.</string>
+    <string name="ai_err_bad_request">Google n\'a pas accepté la forme de la demande. Vérifier qu\'une mise à jour de l\'appli est disponible.</string>
+    <string name="ai_err_detail">Détail : %1$s</string>
+    <string name="ai_err_offline">Pas de connexion à Google. Vérifier le réseau, puis réessayer.</string>
+    <string name="ai_err_too_large">Trop de contenu à envoyer. Choisir « Cette page », ou poser une question plus précise.</string>
+    <string name="ai_err_refused">Google a refusé de répondre pour ce contenu. Reformuler la demande ou choisir d\'autres pages.</string>
+    <string name="ai_err_cut">La réponse a été coupée parce qu\'elle était trop longue : elle est sûrement incomplète. Demander moins de choses à la fois.</string>
+    <string name="ai_err_server">Le service de Google ne répond pas correctement. Réessayer dans quelques instants.</string>
+    <string name="ai_err_empty">Google n\'a rien renvoyé d\'utile. Reformuler la demande ou choisir d\'autres pages.</string>
+    <string name="ai_err_unusable">La réponse est illisible ou vide, elle ne peut pas être utilisée. Réessayer, ou reformuler la demande.</string>
+    <string name="ai_err_no_pages">Aucune page à envoyer. Choisir une autre portée, ou écrire un sujet pour chercher dans tous les carnets.</string>
+    <string name="ai_err_key_format">La clé ne doit contenir ni espace ni saut de ligne.</string>
+</resources>

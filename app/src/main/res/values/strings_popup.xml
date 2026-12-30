@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="popup_expand">Ouvrir dans l\'écran principal</string>
+    <string name="popup_choose">Changer de carnet</string>
+    <string name="popup_pick_title">Carnet à afficher</string>
+    <string name="popup_resize">Redimensionner la fenêtre</string>
+    <string name="popup_bigger">Agrandir la fenêtre</string>
+    <string name="popup_smaller">Réduire la fenêtre</string>
+    <string name="popup_paste">Coller</string>
+</resources>

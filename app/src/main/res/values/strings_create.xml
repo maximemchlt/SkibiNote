@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="create_close">Fermer</string>
+    <string name="create_cover">Couverture</string>
+    <string name="create_template">Modèle</string>
+    <string name="create_covers">Couvertures</string>
+    <string name="create_page_types">Types de page</string>
+    <string name="create_image">Image</string>
+    <string name="create_blank">Vierge</string>
+    <string name="create_more">Plus d\'options</string>
+    <string name="create_paper_white">Papier blanc</string>
+    <string name="create_paper_cream">Papier crème</string>
+    <string name="create_paper_black">Papier noir</string>
+
+    <!-- Couvertures 1 à 6 (Covers.kt), dans l'ordre -->
+    <string-array name="create_cover_names">
+        <item>Fougère</item>
+        <item>Aube</item>
+        <item>Lagon</item>
+        <item>Mosaïque</item>
+        <item>Kraft</item>
+        <item>Nuit</item>
+    </string-array>
+</resources>

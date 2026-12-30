@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Rechercher dans ce carnet</string>
+    <string name="search_count">%1$d / %2$d</string>
+    <string name="search_previous">Résultat précédent</string>
+    <string name="search_next">Résultat suivant</string>
+    <string name="search_close">Fermer la recherche</string>
+    <string name="display_title">Affichage</string>
+    <string name="display_scroll">Sens de défilement</string>
+    <string name="display_scroll_vertical">Vertical</string>
+    <string name="display_scroll_horizontal">Horizontal</string>
+    <string name="display_tint">Couleur du document</string>
+    <string name="display_tint_none">Clair</string>
+    <string name="display_tint_dark">Sombre</string>
+    <string name="display_tint_grey">Gris</string>
+    <string name="display_tint_sepia">Sépia</string>
+    <string name="display_annotations">Afficher les annotations</string>
+    <string name="display_closed">Afficher les commentaires réglés</string>
+    <string name="display_align">Alignement des objets</string>
+    <string name="display_shapes">Reconnaître les formes</string>
+    <string name="display_all_settings">Tous les réglages</string>
+</resources>
